@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#1c1917" />
+    <meta name="description" content="Carta digital de Ramón: picadas, milanesas, hamburguesas, pizzas, postres y tragos de autor en Cordón, Montevideo." />
+    <link rel="icon" type="image/webp" href="https://pub-f24c794dd2b44b4e8351b5f54de70b4a.r2.dev/logo_ramon.webp" />
+    <title>Ramón · Carta Digital</title>
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("ramon-theme");
+          var theme =
+            stored === "light" || stored === "dark"
+              ? stored
+              : window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light";
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

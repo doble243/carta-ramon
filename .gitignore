@@ -1,0 +1,14 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Tooling / Local
+.atl
+
+# Production
+dist
+
+# Environment / OS
+.DS_Store
+*.local
+.env
